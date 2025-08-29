@@ -1,0 +1,30 @@
+[
+  {
+    "id": "A001",
+    "abbreviation": "GCP",
+    "definition": "Google Cloud Platform, a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user products.",
+    "status": "successful",
+    "source": "Google Official Docs"
+  },
+  {
+    "id": "A002",
+    "abbreviation": "IAM",
+    "definition": "Identity and Access Management, the service that lets you grant granular access to specific Google Cloud resources.",
+    "status": "successful",
+    "source": "Google Official Docs"
+  },
+  {
+    "id": "A003",
+    "abbreviation": "MCP",
+    "definition": "Model Context Protocol, a standardized protocol for language models to discover and call external tools and APIs.",
+    "status": "successful",
+    "source": "Google AI Research"
+  },
+  {
+    "id": "A004",
+    "abbreviation": "GenAI",
+    "definition": "Generative Artificial Intelligence.",
+    "status": "pending",
+    "source": "Community Submission"
+  }
+]
